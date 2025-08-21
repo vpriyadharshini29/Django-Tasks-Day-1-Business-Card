@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% load static %}   <!-- add this line -->
+
+{% block content %}
+<div class="container text-center mt-5">
+  <img src="{% static 'profile.jpg' %}" class="rounded-circle" width="150" alt="Profile">
+  <h2>{{ user.name }}</h2>
+  <p>{{ user.role }}</p>
+  <p>Email: {{ user.email }}</p>
+  <p>Phone: {{ user.phone }}</p>
+</div>
+{% endblock %}
